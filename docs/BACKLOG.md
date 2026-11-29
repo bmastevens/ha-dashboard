@@ -24,6 +24,7 @@ Format: one checklist line per item, in priority order (top is next). Tick an it
 
 ## Done
 
+- [x] Weekend homework task removed from Freddie's TaskMate; the Homework section now shows only his Showbie tasks (29 Nov)
 - [x] Freddie's TaskMate card split into Homework, Daily routine and Extra chores sections, with the "if you like" label hidden (24 Nov)
 - [x] TaskMate upgraded to 7.12.1, after a backup, to get headed sections (24 Nov)
 - [x] Showbie tasks worth 2 stars each, and fixed tasks vanishing overnight (24 Nov)
