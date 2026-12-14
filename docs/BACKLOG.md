@@ -6,7 +6,7 @@ Format: one checklist line per item, in priority order (top is next). Tick an it
 
 ## Now
 
-- [ ] Holiday homework for Freddie over Christmas (term ends Wed 16 Dec, back Wed 6 Jan): pause the weekday homework pocket money rule in the holidays, keep long-running homework visible until its due date, and show progress or a countdown on the kids screen. Options proposed 14 Dec (waits on Ben)
+- [ ] Check the holiday homework setup on Sun 20 Dec: holiday mode on from Thu 17 Dec, first holiday settlement uses the planned sessions
 - [ ] Fix Showbie homework tasks dropping off early: TaskMate caps task expiry at 7 days, so homework due more than a week out (e.g. Maths Week 9, due Fri 4 Dec) vanishes before its due date
 - [ ] Confirm the first full week of Freddie's pocket money settles correctly (Sunday 29 Nov, 8pm notification to Ben and Izzy)
 - [ ] Record the go/no-go decision after the 14-day soak (earliest gate was Mon 23 Nov) and close the open pilot tests (waits on Ben)
@@ -25,6 +25,7 @@ Format: one checklist line per item, in priority order (top is next). Tick an it
 
 ## Done
 
+- [x] Holiday homework for Freddie: holiday mode for pocket money (from Thu 17 Dec to Wed 6 Jan, homework counts any day against the week's planned sessions), Dr Frost holiday maths split into 3 weekly sessions that stay visible until done, and a Long homework progress and countdown block on the kids tablet and wall (14 Dec)
 - [x] Freddie's TaskMate card split into Homework, Daily routine and Extra chores sections, with the "if you like" label hidden (24 Nov)
 - [x] TaskMate upgraded to 7.12.1, after a backup, to get headed sections (24 Nov)
 - [x] Showbie tasks worth 2 stars each, and fixed tasks vanishing overnight (24 Nov)
