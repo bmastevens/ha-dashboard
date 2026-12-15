@@ -6,6 +6,7 @@ Format: one checklist line per item, in priority order (top is next). Tick an it
 
 ## Now
 
+- [ ] Check how Freddie gets on with the visual homework card after a few days, and tune the short labels or colours (waits on Ben)
 - [ ] Fix Showbie homework tasks dropping off early: TaskMate caps task expiry at 7 days, so homework due more than a week out (e.g. Maths Week 9, due Fri 4 Dec) vanishes before its due date
 - [ ] Confirm the first full week of Freddie's pocket money settles correctly (Sunday 29 Nov, 8pm notification to Ben and Izzy)
 - [ ] Record the go/no-go decision after the 14-day soak (earliest gate was Mon 23 Nov) and close the open pilot tests (waits on Ben)
@@ -24,6 +25,7 @@ Format: one checklist line per item, in priority order (top is next). Tick an it
 
 ## Done
 
+- [x] Freddie's homework made visual on his tablet and the wall: a colour and icon per subject, 2-3 word labels with details behind a "more" button, "today's one thing" with a big tick (the rest hidden until it's ticked), stars that fill up each week, and coloured progress bars for long homework instead of due dates; same colours on the printed sheet (15 Dec)
 - [x] Freddie's TaskMate card split into Homework, Daily routine and Extra chores sections, with the "if you like" label hidden (24 Nov)
 - [x] TaskMate upgraded to 7.12.1, after a backup, to get headed sections (24 Nov)
 - [x] Showbie tasks worth 2 stars each, and fixed tasks vanishing overnight (24 Nov)
