@@ -24,6 +24,7 @@ Format: one checklist line per item, in priority order (top is next). Tick an it
 
 ## Done
 
+- [x] School-only chores hide themselves on non-school days (holidays, INSET days, weekends): Freddie's Pack school bag, Snackbox and bottle to sink, Shoes and coat on rack; Alex's Shoes on, Book bag, Shoes off; Charge school tablet only on the evening before a school day. Driven by the school-day sensors, so it works every holiday (21 Dec)
 - [x] Freddie's TaskMate card split into Homework, Daily routine and Extra chores sections, with the "if you like" label hidden (24 Nov)
 - [x] TaskMate upgraded to 7.12.1, after a backup, to get headed sections (24 Nov)
 - [x] Showbie tasks worth 2 stars each, and fixed tasks vanishing overnight (24 Nov)
