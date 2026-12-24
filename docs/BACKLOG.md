@@ -25,6 +25,7 @@ Format: one checklist line per item, in priority order (top is next). Tick an it
 
 ## Done
 
+- [x] Freddie can pick which homework to do next: a row of coloured subject buttons above the big tile on his tablet and the wall; the tile and the green tick follow his choice (24 Dec)
 - [x] Freddie's homework made visual on his tablet and the wall: a colour and icon per subject, 2-3 word labels with details behind a "more" button, "today's one thing" with a big tick (the rest hidden until it's ticked), stars that fill up each week, and coloured progress bars for long homework instead of due dates; same colours on the printed sheet (15 Dec)
 - [x] Freddie's TaskMate card split into Homework, Daily routine and Extra chores sections, with the "if you like" label hidden (24 Nov)
 - [x] TaskMate upgraded to 7.12.1, after a backup, to get headed sections (24 Nov)
